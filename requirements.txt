@@ -1,0 +1,4 @@
+vgamepad
+keyboard
+mouse
+pyautogui
